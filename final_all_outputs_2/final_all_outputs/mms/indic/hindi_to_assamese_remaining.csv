@@ -1,0 +1,2 @@
+wer,cer,total_processed,skipped,lang,model,high_resource_rows,low_resource_rows
+0.4364470019848291,0.16049406274193373,5062,0,assamese,facebook/mms-1b-all,50000,5000

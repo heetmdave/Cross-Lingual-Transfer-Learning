@@ -1,0 +1,9 @@
+dataset,language,model,wer,cer,total_processed,skipped,time_seconds
+IndicVoices,bengali,openai/whisper-large-v3,0.8521982985771287,0.5155191230819969,3890,16,24219.5
+IndicVoices,bengali,facebook/mms-1b-all,0.4689264473387036,0.19194481182914513,3890,16,24219.5
+IndicVoices,assamese,openai/whisper-large-v3,1.1546628098410598,0.8407653556357609,5062,0,30161.3
+IndicVoices,assamese,facebook/mms-1b-all,0.5609219454402782,0.24164204167529904,5062,0,30161.3
+ShrutiLipi,bengali,openai/whisper-large-v3,0.9454050930819206,0.5197789827831705,5000,0,43702.9
+ShrutiLipi,bengali,facebook/mms-1b-all,0.538339040854578,0.16511397381563417,5000,0,43702.9
+ShrutiLipi,assamese,openai/whisper-large-v3,1.0608302270025736,0.6173808827929226,5000,0,51172.6
+ShrutiLipi,assamese,facebook/mms-1b-all,0.47803256742565003,0.1367130551179196,5000,0,51172.6

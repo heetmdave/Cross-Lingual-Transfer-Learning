@@ -1,0 +1,2 @@
+wer,cer,total_processed,skipped,lang,model,high_resource_rows,low_resource_rows
+0.3127869345977271,0.14177856341571202,3906,0,bengali,openai/whisper-large-v3,50000,5000

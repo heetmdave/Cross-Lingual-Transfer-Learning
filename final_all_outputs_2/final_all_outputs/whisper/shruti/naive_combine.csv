@@ -1,0 +1,6 @@
+experiment,high_resource_lang,low_resource_lang,high_resource_rows,low_resource_rows,total_rows,wer,cer,total_processed,skipped,model,train_eval_wer
+combined_bilingual_baseline_shrutilipi,bengali,assamese,1000,100,1100,0.5972233442199166,0.19731838203630717,5000,0,openai/whisper-large-v3,14.072847682119205
+combined_bilingual_baseline_shrutilipi,bengali,assamese,2000,200,2200,0.5149276984685693,0.16473117238206744,5000,0,openai/whisper-large-v3,13.765353663701822
+combined_bilingual_baseline_shrutilipi,bengali,assamese,5000,500,5500,0.423711209333995,0.13223216246737907,5000,0,openai/whisper-large-v3,20.44994944388271
+combined_bilingual_baseline_shrutilipi,bengali,assamese,8000,800,8800,0.3794185872061488,0.11671073771299804,5000,0,openai/whisper-large-v3,27.460747157552788
+combined_bilingual_baseline_shrutilipi,bengali,assamese,10000,1000,11000,0.3634349286217124,0.11098813108210703,5000,0,openai/whisper-large-v3,30.44026214081667

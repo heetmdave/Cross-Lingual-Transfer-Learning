@@ -1,0 +1,6 @@
+experiment,lang,rows,corresponding_hr_rows,wer,cer,total_processed,skipped,model,train_eval_wer
+single_lang_baseline,assamese,100,1000,0.7360946563476066,0.33734693432487545,5062,0,openai/whisper-large-v3,22.137404580152673
+single_lang_baseline,assamese,1000,10000,0.5507516194051667,0.2554493015952633,5062,0,openai/whisper-large-v3,12.871794871794872
+single_lang_baseline,assamese,2000,20000,0.5154093517763452,0.2444443838663599,5062,0,openai/whisper-large-v3,22.44501154453761
+single_lang_baseline,assamese,3000,30000,0.4746203437293247,0.22515238417167344,5062,0,openai/whisper-large-v3,29.37115288637498
+single_lang_baseline,assamese,5000,50000,0.45366424076439,0.21616199064432062,5062,0,openai/whisper-large-v3,39.17025044270174

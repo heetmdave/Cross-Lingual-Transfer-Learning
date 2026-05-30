@@ -1,0 +1,6 @@
+wer,cer,total_processed,skipped,lang,model,high_resource_rows,low_resource_rows
+0.6200159259558459,0.21190592719543852,5000,0,assamese,openai/whisper-large-v3,1000,100
+0.5415863636888206,0.17734200573125367,5000,0,assamese,openai/whisper-large-v3,2000,200
+0.4226494789442707,0.13237051500000865,5000,0,assamese,openai/whisper-large-v3,5000,500
+0.372171123241509,0.11440197982474193,5000,0,assamese,openai/whisper-large-v3,8000,800
+0.3530484356787573,0.1073425418473176,5000,0,assamese,openai/whisper-large-v3,10000,1000

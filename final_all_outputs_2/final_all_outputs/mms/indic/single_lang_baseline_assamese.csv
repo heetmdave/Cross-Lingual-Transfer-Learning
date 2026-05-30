@@ -1,0 +1,7 @@
+experiment,lang,rows,corresponding_hr_rows,wer,cer,total_processed,skipped,model,train_eval_wer
+zero_shot,assamese,0,0,0.5609219454402782,0.24164204167529904,5062,0,facebook/mms-1b-all,
+single_lang_finetune,assamese,100,1000,0.5279953225732001,0.20650372373485698,5062,0,facebook/mms-1b-all,47.07379134860051
+single_lang_finetune,assamese,1000,10000,0.49469942916929516,0.18503363901034794,5062,0,facebook/mms-1b-all,47.12820512820513
+single_lang_finetune,assamese,2000,20000,0.4793285430738695,0.1781559061815089,5062,0,facebook/mms-1b-all,44.01506865961842
+single_lang_finetune,assamese,3000,30000,0.4699121443847799,0.1746993206773599,5062,0,facebook/mms-1b-all,42.53867908833805
+single_lang_finetune,assamese,5000,50000,0.45687997168925887,0.1690155818949067,5062,0,facebook/mms-1b-all,42.54490260561599
